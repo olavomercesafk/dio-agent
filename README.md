@@ -60,6 +60,8 @@ Fale naturalmente, com as suas palavras. Nas primeiras vezes, vale usar um dos [
 
 A pesquisa na web usa a busca do seu harness. Se ele não tiver busca própria, veja [como conectar o You.com](docs/youcom-mcp.md), que tem uma opção gratuita.
 
+## 🛡️ Evolução do Projeto: Mentor de Cibersegurança
+documentando o teste realizado com o login vulnerável a SQL Injection (query = f"SELECT * FROM users WHERE user = '{user}' AND pass = '{password}'") e a correção aplicada (cursor.execute("SELECT * FROM users WHERE user = %s AND pass = %s", (user, password)))
 ---
 
 ## 📝 Modelos de prompt
